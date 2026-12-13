@@ -1,30 +1,29 @@
 const INFO = {
 	main: {
-		title: "Reactfolio by truethari",
-		name: "Tharindu N.",
-		email: "mail@tharindu.dev",
+		title: "Reactfolio by Ketan Chauhan",
+		name: "Ketan Chauhan",
+		email: "ketanchauhan4356@gmail.com",
 		logo: "../logo.png",
 	},
 
 	socials: {
 		twitter: "https://twitter.com/",
-		github: "https://github.com/",
-		linkedin: "https://linkedin.com/",
+		github: "https://github.com/KetanChauhan21",
+		linkedin: "https://www.linkedin.com/in/ketanchauhan-dev/",
 		instagram: "https://instagram.com/",
 		stackoverflow: "https://stackoverflow.com/",
-		facebook: "https://facebook.com/",
 	},
 
 	homepage: {
 		title: "Full-Stack Software Developer | Building Innovative Digital Experiences.",
 		description:
-			"I am a backend developer with expertise in Node.js. I have experience in building scalable, secure and reliable web applications using various frameworks and technologies. I enjoy solving complex problems and learning new skills. I am passionate about creating high-quality code that follows best practices and industry standards. I am always looking for new challenges and opportunities to grow as a developer.",
+			"I am a Full-Stack Software Developer specializing in Node.js and modern web technologies. Experienced in building scalable, secure, and high-performance applications, developing responsive user interfaces, and designing robust backend systems and APIs. I also explore AI technologies and integrate AI-powered solutions to build smarter applications. Passionate about clean code, problem-solving, continuous learning, and creating impactful digital products.",
 	},
 
 	about: {
-		title: "I’m Tharindu N. I live in Sri Lanka, where I design the future.",
+		title: "I'm Ketan Chauhan, a Full-Stack Developer who loves turning ideas into innovative, high-performance digital experiences.",
 		description:
-			"I've worked on a variety of projects over the years and I'm proud of the progress I've made. Many of these projects are open-source and available for others to explore and contribute to. If you're interested in any of the projects I've worked on, please feel free to check out the code and suggest any improvements or enhancements you might have in mind. Collaborating with others is a great way to learn and grow, and I'm always open to new ideas and feedback.",
+			"I specialize in frontend and backend development, creating responsive, user-friendly interfaces and scalable backend solutions. With expertise in modern frontend technologies and Node.js, I enjoy turning ideas into functional, high-performance applications. I'm also interested in AI and integrating intelligent features into web applications. I love exploring new technologies, solving problems, and continuously improving my skills through building real-world projects.",
 	},
 
 	articles: {
